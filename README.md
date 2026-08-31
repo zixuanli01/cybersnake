@@ -61,6 +61,18 @@ Recommended public description:
 
 Hardware-control code is a research prototype and must be recalibrated and safety-checked for the actual vehicle before execution.
 
+## Posters and videos
+
+![CyberSnake software poster preview](presentations/final_poster/SURF_software_poster_v2_preview.png)
+
+- [Final SURF project poster (PDF)](presentations/final_poster/Final-POSTER-SURF-2026.pdf)
+- [Editable software-team poster (PPTX)](presentations/final_poster/SURF_software_poster_v2_editable.pptx)
+- [Rendered software-team poster (PDF)](presentations/final_poster/SURF_software_poster_v2.pdf)
+- [CyberSnake project demonstration video](media/videos/CyberSnake_project_demo.mp4)
+- [V1 top-down scanner-selection animation](media/videos/v1_topdown_scan_animation.mp4)
+
+The project demonstration is a communication artifact covering the wider project. The scanner animation is a simulation visualisation. Neither is evidence of completed six-robot autonomous physical docking; the verified completion boundary remains the one stated above.
+
 ## Archive reading order
 
 1. [CLOSEOUT_SUMMARY.md](01_project_overview/CLOSEOUT_SUMMARY.md) — final outcome and research contribution.

@@ -1,0 +1,9 @@
+# Keep publication and evidence media out of textual diffs and line-ending conversion.
+*.pdf binary
+*.ppt binary
+*.pptx binary
+*.mp4 binary
+*.mov binary
+*.png binary
+*.jpg binary
+*.jpeg binary

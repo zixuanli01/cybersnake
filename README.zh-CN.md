@@ -64,6 +64,18 @@ CyberSnake 的目标始终是：
 
 这些实车代码是研究原型。重新控制任何车辆前，必须按实际硬件重新检查设备、固件、轮子方向、标定和急停行为。
 
+## 海报和视频
+
+![CyberSnake 软件海报预览](presentations/final_poster/SURF_software_poster_v2_preview.png)
+
+- [SURF 最终项目海报（PDF）](presentations/final_poster/Final-POSTER-SURF-2026.pdf)
+- [可编辑软件组海报（PPTX）](presentations/final_poster/SURF_software_poster_v2_editable.pptx)
+- [软件组海报导出版（PDF）](presentations/final_poster/SURF_software_poster_v2.pdf)
+- [CyberSnake 项目演示视频](media/videos/CyberSnake_project_demo.mp4)
+- [V1 俯视扫描仿真动画](media/videos/v1_topdown_scan_animation.mp4)
+
+项目演示视频用于整体项目介绍，扫描动画属于仿真可视化。它们都不表示已经完成六车全自主实车对接，项目完成边界仍以上文说明为准。
+
 ## 建议阅读顺序
 
 1. [项目结项总结](01_project_overview/CLOSEOUT_SUMMARY.md)

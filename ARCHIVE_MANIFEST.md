@@ -14,6 +14,7 @@ cybersnake_project_archive/
 ├── UPLOAD_TO_GIT.md                # 到底上传什么及命令模板
 ├── README_ARCHIVE.md               # 旧入口兼容文件
 ├── .gitignore
+├── .gitattributes                  # 二进制媒体的 Git 属性
 │
 ├── 01_project_overview/            # 项目总览与时间线
 │   ├── CLOSEOUT_SUMMARY.md
@@ -55,7 +56,18 @@ cybersnake_project_archive/
 │
 ├── configs/                        # 脱敏示例配置
 ├── examples/                       # 少量经过审核的实验例子
-└── presentations/                  # PPT/PDF 上传策略说明
+├── presentations/                  # 已审核的最终海报
+│   ├── README.md
+│   └── final_poster/
+│       ├── Final-POSTER-SURF-2026.pdf
+│       ├── SURF_software_poster_v2_editable.pptx
+│       ├── SURF_software_poster_v2.pdf
+│       └── SURF_software_poster_v2_preview.png
+└── media/                          # 已审核的演示与仿真视频
+    ├── README.md
+    └── videos/
+        ├── CyberSnake_project_demo.mp4
+        └── v1_topdown_scan_animation.mp4
 ```
 
 ## 推荐阅读顺序
@@ -84,8 +96,9 @@ cybersnake_project_archive/
 | `software` | 六车仿真程序和临时三车实车验证程序 |
 | `configs` | 可提交的脱敏配置模板，真实本地配置不入 Git |
 | `examples` | 少量真实/合成示例及其证据边界 |
-| `presentations` | 最终海报、组会 PPT 和大视频的发布建议 |
+| `presentations` | 最终项目海报、可编辑软件海报、PDF 和预览图 |
+| `media` | 已审核的项目演示视频和扫描仿真动画 |
 
 ## 归档边界
 
-这个目录现在是可以作为 Git 仓库基础的“结项文档 + 脱敏代码 + 测试 + 示例配置 + 少量证据”版本。原始私钥、真实内网配置、重复二进制依赖、全部运行日志和未审核媒体仍然没有复制进来。上传前继续按 `UPLOAD_TO_GIT.md` 和 `06_git_release/GIT_RELEASE_GUIDE.md` 做最终人工确认。
+这个目录现在是可以公开发布的“结项文档 + 脱敏代码 + 测试 + 示例配置 + 精选证据 + 最终海报与演示视频”版本。原始私钥、真实内网配置、重复二进制依赖、全部运行日志、原始大视频和其他未审核媒体仍然没有复制进来。后续新增材料时继续按 `UPLOAD_TO_GIT.md` 和 `06_git_release/GIT_RELEASE_GUIDE.md` 做人工确认。

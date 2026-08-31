@@ -1,10 +1,21 @@
 # Media and Evidence Index
 
-This is a logical index of media known from the project discussion. It is not a claim that every item is already copied into this archive folder.
+This index distinguishes selected public-release artifacts already included in the repository from larger or unreviewed source media retained outside it.
+
+## Included in this repository
+
+- `presentations/final_poster/Final-POSTER-SURF-2026.pdf` — final project poster;
+- `presentations/final_poster/SURF_software_poster_v2_editable.pptx` — editable software-team poster;
+- `presentations/final_poster/SURF_software_poster_v2.pdf` — rendered software-team poster;
+- `presentations/final_poster/SURF_software_poster_v2_preview.png` — poster preview;
+- `media/videos/CyberSnake_project_demo.mp4` — project communication/demo video;
+- `media/videos/v1_topdown_scan_animation.mp4` — simulation visualisation.
 
 ## A. Real experiment video
 
 ### 1. Onboard ArUco / first-person vision video
+
+Repository status: raw recording not included; retained in the external source archive.
 
 Purpose:
 - demonstrates real onboard camera operation;
@@ -13,6 +24,8 @@ Purpose:
 - useful as evidence that the vision pipeline is not only a static screenshot.
 
 ### 2. Three-robot physical movement / docking-sequence video
+
+Repository status: raw recording not included; retained in the external source archive.
 
 Purpose:
 - shows the three borrowed robot platforms operating physically;
@@ -105,20 +118,14 @@ Purpose:
 Archive copies should include, when finalised:
 
 - final SURF poster source;
-- final poster PDF / JPG;
+- final poster PDF / preview image;
 - final optional project video;
 - final presentation / progress deck;
 - final public Git repository snapshot / release tag.
 
-Known final communication files in the project media collection include:
+The reviewed final poster, editable software poster, preview and compact project video are now included using the repository paths listed above.
 
-- `SURF_software_poster_v2_editable.pptx` — editable software-team poster source;
-- `V1.2-Final-POSTER-SURF-2026.pdf` — final poster PDF record;
-- `CYBERSNAKE_Scientific_Poster_A1.pptx` — A1 poster source;
-- `Video.mp4` and `soft final.mp4` — final / software communication video candidates;
-- physical experiment clips and selected PCB / scan images.
-
-These files should be copied into a public repository only after size, privacy, ownership and evidence-label checks.
+Larger sources remain outside normal Git history, including the high-resolution `soft final.mp4`, the 90-second high-quality render, raw physical experiment clips, intermediate poster sources and selected PCB / scan collections. Publish those only after separate size, privacy, ownership and evidence-label checks, preferably through a release or external archive.
 
 ## G. Group-meeting presentation record
 

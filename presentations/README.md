@@ -1,14 +1,18 @@
 # Presentations and Poster Sources
 
-Git can store PPTX and PDF files, but the full presentation collection is not copied into this clean repository by default.
+## Included public-release artifacts
 
-Recommended policy:
+The `final_poster/` directory contains:
 
-- keep the final editable software poster and a rendered PDF/JPG if publication permission is clear;
-- keep the four group-meeting decks in the private project archive, or attach them to a GitHub Release;
-- do not duplicate large videos in normal Git history;
-- link final videos from the project README or GitHub Release;
-- verify team names, faces, logos, third-party figures and image permissions before public release.
+- `Final-POSTER-SURF-2026.pdf` — final project-poster record;
+- `SURF_software_poster_v2_editable.pptx` — editable software-team poster source;
+- `SURF_software_poster_v2.pdf` — rendered software-team poster;
+- `SURF_software_poster_v2_preview.png` — lightweight README preview.
 
-The content of the four group-meeting decks is already preserved textually in `01_project_overview/PROJECT_TIMELINE.md` and `01_project_overview/SOURCE_RECORDS.md`.
+These selected artifacts were included in the public archive by its maintainer. The complete presentation collection is still not duplicated in this repository.
 
+## Retained privately
+
+The four historical group-meeting decks remain in the private project archive. Their algorithm-design chronology is preserved textually in `01_project_overview/PROJECT_TIMELINE.md` and `01_project_overview/SOURCE_RECORDS.md`.
+
+Large source videos, raw experiment recordings, intermediate poster versions and third-party reference material should remain outside normal Git history unless separately reviewed and published through a GitHub Release.
