@@ -1,0 +1,27 @@
+{
+  "dictionary": "DICT_4X4_50",
+  "allowed_ids": [1, 2, 3, 4, 5, 6],
+  "marker_size_m": 0.06,
+  "camera": {
+    "width": 640,
+    "height": 480,
+    "sensor_width": 1640,
+    "sensor_height": 1232,
+    "fps": 20
+  },
+  "calibration_file": "camera_calibration.json",
+  "fallback_intrinsics": {
+    "source": "nominal_imx219_not_calibrated",
+    "fx": 529.0,
+    "fy": 529.0,
+    "cx": 320.0,
+    "cy": 240.0,
+    "dist_coeffs": [0.0, 0.0, 0.0, 0.0, 0.0]
+  },
+  "distance_smoothing_window": 5,
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8080,
+    "jpeg_quality": 82
+  }
+}

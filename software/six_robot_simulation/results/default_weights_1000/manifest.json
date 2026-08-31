@@ -1,0 +1,33 @@
+{
+  "artifact_sha256": {
+    "failures.jsonl": "7c8b9dfaaafa6863af577867ff13fcc7f8767e58999f565567eda6fbe80b4c90",
+    "paired_comparison.csv": "6748571b8b4117a8459e630b96681a1312be51b0facada846e75d80e5118c59a",
+    "resolved_config.json": "53cba66c327de2c06909fdc40850f5eb5c89b549bd65acdff39f3dba08c689fa",
+    "scene_0001.svg": "9a1e8c8b4e96c2d22f99a36b5949e39929f69ef05377a5b3f77f964d55147183",
+    "scenes.jsonl": "d76c450c336d77683e9cac74714532eb21505569bf7a4548a68e2bee08092ba9",
+    "sessions.jsonl": "25f1af989e89a8042d8bf532961c3667854162659a7ffb7537bec34395f0a509",
+    "summary.csv": "e68df0863d02680867465deb169302cb89cf9b8cd68ff38d6dc1557ba2994151",
+    "summary.json": "a65e4ffd9448d835fe31411941afa1b33387732c17a707b434f4a59ea5dd12bc",
+    "summary.svg": "00a20235983e593f4f41ecfa67d9863cfa30c6f873a02f1e8caf8f96aeebbec5",
+    "trial_metrics.csv": "099e5b5ad4349cd6373327049871882bd741fbd78b928f00e65365151325ed63"
+  },
+  "complete": true,
+  "config_sha256": "0a1c218dc0d4938240189da14c947a9539f4be2d6e774c169998a83b12105414",
+  "files": [
+    "failures.jsonl",
+    "paired_comparison.csv",
+    "resolved_config.json",
+    "scene_0001.svg",
+    "scenes.jsonl",
+    "sessions.jsonl",
+    "summary.csv",
+    "summary.json",
+    "summary.svg",
+    "trial_metrics.csv",
+    "manifest.json"
+  ],
+  "package_source_sha256": "b25f9221d95094fff82ad42d1cad3738b37f6da1d8a275b7753120ad47470289",
+  "scenes_sha256": "29afbdff397961479d2b252aa31392b36d421cc61c957ca2e50d15df2b4abe9a",
+  "schema_version": "1.1",
+  "session_schema_version": "1.1"
+}

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.whl
+dock_config.json
+dock_runs/

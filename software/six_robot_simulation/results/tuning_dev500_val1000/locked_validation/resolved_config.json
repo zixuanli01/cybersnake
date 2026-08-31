@@ -1,0 +1,31 @@
+{
+  "generator": {
+    "boundary_margin_m": 0.1,
+    "max_layout_attempts": 20000,
+    "min_separation_m": 0.22,
+    "n_robots": 6,
+    "require_range_connected": true,
+    "world_size_m": 2.0
+  },
+  "master_seed": 20260810,
+  "sensor": {
+    "marker_max_incidence_deg": 65.0,
+    "max_range_m": 1.05,
+    "min_range_m": 0.1
+  },
+  "simulation": {
+    "initial_scanner_id": 1,
+    "max_scan_sessions": 12,
+    "normalized_weights": [
+      0.4,
+      0.1,
+      0.5
+    ],
+    "recovery_angular_speed_deg_s": 45.0,
+    "recovery_delta_deg": 90.0,
+    "scan_angular_speed_deg_s": 30.0,
+    "weight_confidence": 0.1,
+    "weight_frontier": 0.5,
+    "weight_spatial_novelty": 0.4
+  }
+}

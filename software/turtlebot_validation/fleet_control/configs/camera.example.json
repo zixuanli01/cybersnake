@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "warning": "Sanitized example only. Replace intrinsics and transforms with per-camera measurements.",
+  "car_id": 1,
+  "dictionary": "DICT_4X4_50",
+  "allowed_ids": [2, 3],
+  "marker_size_m": 0.06,
+  "width": 640,
+  "height": 480,
+  "intrinsics": {
+    "fx": 500.0,
+    "fy": 500.0,
+    "cx": 320.0,
+    "cy": 240.0,
+    "dist_coeffs": [0, 0, 0, 0, 0]
+  }
+}

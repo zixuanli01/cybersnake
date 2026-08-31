@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*_frames/
+*_scan.json
+fleet_observation_report.json
+fleet_observations.jsonl
+configs/*.local.json
+fleet_readonly/*local*.json

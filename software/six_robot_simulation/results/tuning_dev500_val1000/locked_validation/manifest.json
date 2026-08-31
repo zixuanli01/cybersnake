@@ -1,0 +1,33 @@
+{
+  "artifact_sha256": {
+    "failures.jsonl": "be45bc240b5757c662c3cf0656cdc28a47752c9a3795c086ad38c27ac2c3d416",
+    "paired_comparison.csv": "74dbb24ae57daa02085245a16c2420ac0b9146d576c62d2ca466da6a284ee5bb",
+    "resolved_config.json": "a78af97add947035b7a070b9483546641b2ff2c2c6e693280a8bc8923d5fb5d8",
+    "scene_0001.svg": "6f5b139db7a2ed605416346f11e5322501fc8072ffc3bc62f1ed55966e728de4",
+    "scenes.jsonl": "145bdd318d283fd139e924d58094602be0b7f3c75493f0160d0e760b4f6d7913",
+    "sessions.jsonl": "d6cad1669edce4ff5129c4fee9c4894d93c5bcce279918d155814afedeb06535",
+    "summary.csv": "38214807159d47841aea363699e8e0cf4ac5acfd970ecb002962e6e09c0d3ee5",
+    "summary.json": "79175638a51774170b8c120b7a36fa3731fc6400ebe26e144b4e2eb423a09437",
+    "summary.svg": "affc99a976ee012a676f994a4a3598a2863bedfd90e3a8131469b6c5b88f8e85",
+    "trial_metrics.csv": "c0d016e5a952b6a8c7946b1d3b68fe59d235db0c61c569612495215dc1b2c590"
+  },
+  "complete": true,
+  "config_sha256": "0962a41a7ca3601dfec2e2375b537a7c5ee75592b6f41199b3adf8f1972bc497",
+  "files": [
+    "failures.jsonl",
+    "paired_comparison.csv",
+    "resolved_config.json",
+    "scene_0001.svg",
+    "scenes.jsonl",
+    "sessions.jsonl",
+    "summary.csv",
+    "summary.json",
+    "summary.svg",
+    "trial_metrics.csv",
+    "manifest.json"
+  ],
+  "package_source_sha256": "b25f9221d95094fff82ad42d1cad3738b37f6da1d8a275b7753120ad47470289",
+  "scenes_sha256": "3abded954b66cb6278dd63ba34d1b2c7eeaa1f9a5253b23b2351bac8b949fce5",
+  "schema_version": "1.1",
+  "session_schema_version": "1.1"
+}

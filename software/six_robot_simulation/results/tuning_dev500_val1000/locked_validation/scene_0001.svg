@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="580" viewBox="0 0 1120 580">
+<rect width="100%" height="100%" fill="#FAFBFD"/>
+<text x="50.0" y="45.0" font-size="24" font-weight="700" fill="#172033">Scene 1 replay (seed 6547695248031955361)</text>
+<rect x="70" y="90" width="430" height="430" fill="white" stroke="#AAB2C0"/>
+<text x="70.0" y="72.0" font-size="17" font-weight="700" fill="#172033">V1_FARTHEST</text>
+<line x1="262.1" y1="286.6" x2="441.6" y2="159.3" stroke="#B8C0CC" stroke-width="2"/>
+<text x="351.9" y="218.9" font-size="10" fill="#697386">s1</text>
+<line x1="338.4" y1="309.2" x2="441.6" y2="159.3" stroke="#B8C0CC" stroke-width="2"/>
+<text x="390.0" y="230.2" font-size="10" fill="#697386">s2</text>
+<line x1="262.1" y1="286.6" x2="338.4" y2="309.2" stroke="#B8C0CC" stroke-width="2"/>
+<text x="300.3" y="293.9" font-size="10" fill="#697386">s3</text>
+<line x1="214.2" y1="280.5" x2="338.4" y2="309.2" stroke="#B8C0CC" stroke-width="2"/>
+<text x="276.3" y="290.9" font-size="10" fill="#697386">s4</text>
+<line x1="338.4" y1="309.2" x2="366.1" y2="372.0" stroke="#B8C0CC" stroke-width="2"/>
+<text x="352.3" y="336.6" font-size="10" fill="#697386">s4</text>
+<line x1="262.1" y1="286.6" x2="214.2" y2="280.5" stroke="#B8C0CC" stroke-width="2"/>
+<text x="238.2" y="279.6" font-size="10" fill="#697386">s5</text>
+<line x1="214.2" y1="280.5" x2="366.1" y2="372.0" stroke="#B8C0CC" stroke-width="2"/>
+<text x="290.2" y="322.3" font-size="10" fill="#697386">s5</text>
+<line x1="214.2" y1="280.5" x2="106.5" y2="473.7" stroke="#B8C0CC" stroke-width="2"/>
+<text x="160.3" y="373.1" font-size="10" fill="#697386">s5</text>
+<line x1="262.1" y1="286.6" x2="254.0" y2="263.0" stroke="#4472C4" stroke-width="4" stroke-linecap="round"/>
+<circle cx="262.1" cy="286.6" r="15" fill="#4472C4" stroke="white" stroke-width="2"/>
+<text x="257.1" y="291.6" font-size="14" font-weight="700" fill="white">1</text>
+<line x1="214.2" y1="280.5" x2="239.2" y2="279.8" stroke="#ED7D31" stroke-width="4" stroke-linecap="round"/>
+<circle cx="214.2" cy="280.5" r="15" fill="#ED7D31" stroke="white" stroke-width="2"/>
+<text x="209.2" y="285.5" font-size="14" font-weight="700" fill="white">2</text>
+<line x1="338.4" y1="309.2" x2="316.6" y2="297.0" stroke="#70AD47" stroke-width="4" stroke-linecap="round"/>
+<circle cx="338.4" cy="309.2" r="15" fill="#70AD47" stroke="white" stroke-width="2"/>
+<text x="333.4" y="314.2" font-size="14" font-weight="700" fill="white">3</text>
+<line x1="366.1" y1="372.0" x2="377.7" y2="394.2" stroke="#A64D79" stroke-width="4" stroke-linecap="round"/>
+<circle cx="366.1" cy="372.0" r="15" fill="#A64D79" stroke="white" stroke-width="2"/>
+<text x="361.1" y="377.0" font-size="14" font-weight="700" fill="white">4</text>
+<line x1="106.5" y1="473.7" x2="113.9" y2="497.6" stroke="#5B9BD5" stroke-width="4" stroke-linecap="round"/>
+<circle cx="106.5" cy="473.7" r="15" fill="#5B9BD5" stroke="white" stroke-width="2"/>
+<text x="101.5" y="478.7" font-size="14" font-weight="700" fill="white">5</text>
+<line x1="441.6" y1="159.3" x2="427.2" y2="138.9" stroke="#FFC000" stroke-width="4" stroke-linecap="round"/>
+<circle cx="441.6" cy="159.3" r="15" fill="#FFC000" stroke="white" stroke-width="2"/>
+<text x="436.6" y="164.3" font-size="14" font-weight="700" fill="white">6</text>
+<text x="70.0" y="548.0" font-size="13" fill="#30394A">Scanner path: 1 -&gt; 6 -&gt; 3 -&gt; 2</text>
+<text x="70.0" y="570.0" font-size="13" font-weight="700" fill="#30394A">SUCCESS; scans=5, recoveries=1</text>
+<rect x="620" y="90" width="430" height="430" fill="white" stroke="#AAB2C0"/>
+<text x="620.0" y="72.0" font-size="17" font-weight="700" fill="#172033">V2_SCORE</text>
+<line x1="812.1" y1="286.6" x2="991.6" y2="159.3" stroke="#B8C0CC" stroke-width="2"/>
+<text x="901.9" y="218.9" font-size="10" fill="#697386">s1</text>
+<line x1="888.4" y1="309.2" x2="991.6" y2="159.3" stroke="#B8C0CC" stroke-width="2"/>
+<text x="940.0" y="230.2" font-size="10" fill="#697386">s2</text>
+<line x1="812.1" y1="286.6" x2="888.4" y2="309.2" stroke="#B8C0CC" stroke-width="2"/>
+<text x="850.3" y="293.9" font-size="10" fill="#697386">s3</text>
+<line x1="764.2" y1="280.5" x2="888.4" y2="309.2" stroke="#B8C0CC" stroke-width="2"/>
+<text x="826.3" y="290.9" font-size="10" fill="#697386">s4</text>
+<line x1="888.4" y1="309.2" x2="916.1" y2="372.0" stroke="#B8C0CC" stroke-width="2"/>
+<text x="902.3" y="336.6" font-size="10" fill="#697386">s4</text>
+<line x1="812.1" y1="286.6" x2="916.1" y2="372.0" stroke="#B8C0CC" stroke-width="2"/>
+<text x="864.1" y="325.3" font-size="10" fill="#697386">s5</text>
+<line x1="764.2" y1="280.5" x2="916.1" y2="372.0" stroke="#B8C0CC" stroke-width="2"/>
+<text x="840.2" y="322.3" font-size="10" fill="#697386">s5</text>
+<line x1="812.1" y1="286.6" x2="764.2" y2="280.5" stroke="#B8C0CC" stroke-width="2"/>
+<text x="788.2" y="279.6" font-size="10" fill="#697386">s6</text>
+<line x1="764.2" y1="280.5" x2="656.5" y2="473.7" stroke="#B8C0CC" stroke-width="2"/>
+<text x="710.3" y="373.1" font-size="10" fill="#697386">s6</text>
+<line x1="812.1" y1="286.6" x2="804.0" y2="263.0" stroke="#4472C4" stroke-width="4" stroke-linecap="round"/>
+<circle cx="812.1" cy="286.6" r="15" fill="#4472C4" stroke="white" stroke-width="2"/>
+<text x="807.1" y="291.6" font-size="14" font-weight="700" fill="white">1</text>
+<line x1="764.2" y1="280.5" x2="789.2" y2="279.8" stroke="#ED7D31" stroke-width="4" stroke-linecap="round"/>
+<circle cx="764.2" cy="280.5" r="15" fill="#ED7D31" stroke="white" stroke-width="2"/>
+<text x="759.2" y="285.5" font-size="14" font-weight="700" fill="white">2</text>
+<line x1="888.4" y1="309.2" x2="866.6" y2="297.0" stroke="#70AD47" stroke-width="4" stroke-linecap="round"/>
+<circle cx="888.4" cy="309.2" r="15" fill="#70AD47" stroke="white" stroke-width="2"/>
+<text x="883.4" y="314.2" font-size="14" font-weight="700" fill="white">3</text>
+<line x1="916.1" y1="372.0" x2="927.7" y2="394.2" stroke="#A64D79" stroke-width="4" stroke-linecap="round"/>
+<circle cx="916.1" cy="372.0" r="15" fill="#A64D79" stroke="white" stroke-width="2"/>
+<text x="911.1" y="377.0" font-size="14" font-weight="700" fill="white">4</text>
+<line x1="656.5" y1="473.7" x2="663.9" y2="497.6" stroke="#5B9BD5" stroke-width="4" stroke-linecap="round"/>
+<circle cx="656.5" cy="473.7" r="15" fill="#5B9BD5" stroke="white" stroke-width="2"/>
+<text x="651.5" y="478.7" font-size="14" font-weight="700" fill="white">5</text>
+<line x1="991.6" y1="159.3" x2="977.2" y2="138.9" stroke="#FFC000" stroke-width="4" stroke-linecap="round"/>
+<circle cx="991.6" cy="159.3" r="15" fill="#FFC000" stroke="white" stroke-width="2"/>
+<text x="986.6" y="164.3" font-size="14" font-weight="700" fill="white">6</text>
+<text x="620.0" y="548.0" font-size="13" fill="#30394A">Scanner path: 1 -&gt; 6 -&gt; 3 -&gt; 4 -&gt; 2</text>
+<text x="620.0" y="570.0" font-size="13" font-weight="700" fill="#30394A">SUCCESS; scans=6, recoveries=1</text>
+</svg>

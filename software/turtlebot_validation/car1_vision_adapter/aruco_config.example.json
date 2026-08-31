@@ -1,0 +1,9 @@
+{
+  "dictionary": "DICT_4X4_50",
+  "allowed_ids": [1, 2, 3],
+  "marker_size_m": 0.06,
+  "camera": {"device": "/dev/video0"},
+  "fallback_intrinsics": {"fx": 529.0, "fy": 529.0, "cx": 320.0, "cy": 240.0, "dist_coeffs": [0, 0, 0, 0, 0]},
+  "distance_smoothing_window": 3,
+  "server": {"host": "0.0.0.0", "port": 8080, "jpeg_quality": 82}
+}

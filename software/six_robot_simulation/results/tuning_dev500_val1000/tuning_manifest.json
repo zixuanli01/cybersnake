@@ -1,0 +1,17 @@
+{
+  "artifact_sha256": {
+    "development_scenes.jsonl": "4fdb8b651d7d72fede7e4e3556b6054b68d8503daadce49b48cdb7d76d5f2271",
+    "development_weight_sweep.csv": "5950cf86d1bf279be4cbe7886b83fca86c0a07f9add675c6065ec9e16940b64b",
+    "tuning_summary.json": "b398fc493ee6e387df15d915b21758909e84effd78a3c43518d45cc17db26d2e"
+  },
+  "complete": true,
+  "files": [
+    "development_scenes.jsonl",
+    "development_weight_sweep.csv",
+    "tuning_summary.json",
+    "locked_validation/manifest.json",
+    "tuning_manifest.json"
+  ],
+  "locked_validation_manifest_sha256": "a90b33bf0dc8d86c058010a64d4f8b6a604a12f803fa9d2493517835489fd002",
+  "schema_version": "1.1"
+}

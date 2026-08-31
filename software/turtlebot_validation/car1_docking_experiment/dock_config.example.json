@@ -1,0 +1,10 @@
+{
+  "dictionary": "DICT_4X4_50",
+  "target_tag_id": 3,
+  "marker_size_m": 0.06,
+  "camera": {"device": "/dev/video0", "width": 640, "height": 480},
+  "opencr": {"device": "/dev/ttyACM0", "baudrate": 1000000},
+  "fallback_intrinsics": {"fx": 529.0, "fy": 529.0, "cx": 320.0, "cy": 240.0, "dist_coeffs": [0, 0, 0, 0, 0]},
+  "scan": {"step_deg": 30.0, "directions": 12, "photos_per_direction": 2, "turn_speed_rad_s": 0.22, "settle_s": 0.7},
+  "docking": {"target_camera_to_tag_m": 0.10, "visual_handoff_m": 0.14, "max_blind_final_m": 0.04, "approach_speed_m_s": 0.025, "approach_pulse_s": 0.45, "align_tolerance_px": 22}
+}

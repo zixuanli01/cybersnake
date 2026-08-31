@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "example": "synthetic_schema_example_not_physical_evidence",
+  "scanner_car_id": 3,
+  "step_degrees": 30.0,
+  "clockwise": false,
+  "records": [
+    {
+      "direction_index": 0,
+      "commanded_yaw_rad": 0.0,
+      "photo_index": 0,
+      "detections": [
+        {
+          "id": 1,
+          "range_m": 0.5,
+          "marker_normal_right_rad": 0.0,
+          "tvec_m": [0.0, 0.0, 0.5]
+        }
+      ]
+    },
+    {
+      "direction_index": 0,
+      "commanded_yaw_rad": 0.0,
+      "photo_index": 1,
+      "detections": [
+        {
+          "id": 1,
+          "range_m": 0.51,
+          "marker_normal_right_rad": 0.0,
+          "tvec_m": [0.01, 0.0, 0.51]
+        }
+      ]
+    }
+  ]
+}

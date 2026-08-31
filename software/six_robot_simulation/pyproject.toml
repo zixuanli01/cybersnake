@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sixcar-scan"
+version = "0.1.0"
+description = "Paired 2D Monte Carlo simulation for six-car scanner selection"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+sixcar-scan = "sixcar_scan.cli:main"
+
+[tool.setuptools]
+packages = ["sixcar_scan"]

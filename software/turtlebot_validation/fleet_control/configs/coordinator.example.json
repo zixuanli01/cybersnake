@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "purpose": "experimental_three_turtlebot_observation_coordinator",
+  "scanner_car_id": 3,
+  "target_car_ids": [1, 2],
+  "remote_scan_path": "/tmp/fleet_scan.json",
+  "reveal_step_degrees": 90.0,
+  "max_reveal_steps": 3,
+  "scan_options": {
+    "directions": 12,
+    "step_degrees": 30.0,
+    "photos_per_stop": 2
+  },
+  "cars": {
+    "1": {
+      "ssh_target": "turtlebot-car-1",
+      "working_directory": "fleet_agent",
+      "python": "python3",
+      "backend": "dxl",
+      "camera": "raw10",
+      "vision_config": "camera.json",
+      "motor_device": "/dev/ttyACM0",
+      "baudrate": 500000
+    },
+    "2": {
+      "ssh_target": "turtlebot-car-2",
+      "working_directory": "fleet_agent",
+      "python": "python3",
+      "backend": "rosserial",
+      "camera": "picamera",
+      "vision_config": "camera.json",
+      "motor_device": "/dev/ttyACM0"
+    },
+    "3": {
+      "ssh_target": "turtlebot-car-3",
+      "working_directory": "fleet_agent",
+      "python": "python3",
+      "backend": "dxl",
+      "camera": "picamera",
+      "vision_config": "camera.json",
+      "motor_device": "/dev/ttyACM0",
+      "baudrate": 1000000
+    }
+  }
+}

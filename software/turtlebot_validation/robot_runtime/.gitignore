@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+aruco_config.json
+camera_calibration.json
+camera_python_test.jpg
+scan_photos/

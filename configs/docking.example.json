@@ -1,0 +1,20 @@
+{
+  "dictionary": "DICT_4X4_50",
+  "target_tag_id": 1,
+  "marker_size_m": 0.06,
+  "scan": {
+    "step_deg": 15.0,
+    "directions": 24,
+    "photos_per_direction": 2,
+    "settle_s": 0.7
+  },
+  "docking": {
+    "target_camera_to_tag_m": 0.10,
+    "visual_handoff_m": 0.14,
+    "max_blind_final_m": 0.04,
+    "approach_speed_m_s": 0.025,
+    "align_tolerance_px": 22
+  },
+  "warning": "Prototype example only. Calibrate camera, motion and geometry for each robot before physical use."
+}
+

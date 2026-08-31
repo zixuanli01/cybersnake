@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "purpose": "sanitised_three_robot_physical_validation_example",
+  "aruco": {
+    "dictionary": "DICT_4X4_50",
+    "marker_size_m": 0.06,
+    "allowed_ids": [1, 2, 3, 4, 5, 6]
+  },
+  "workspace": {
+    "width_m": 1.5,
+    "depth_m": 1.5,
+    "axis_reference_robot_id": 3,
+    "axis_definition": "Initial forward camera direction of the reference robot"
+  },
+  "vehicle_geometry": {
+    "footprint_length_m": 0.30,
+    "footprint_width_m": 0.30,
+    "camera_from_center_forward_m": 0.15,
+    "camera_height_m": 0.10,
+    "rear_tag_from_center_m": -0.15,
+    "rear_tag_height_m": 0.06,
+    "tag_faces": "rear"
+  },
+  "final_formation": {
+    "heading": "same_as_reference_robot_initial_heading",
+    "front_to_rear_clearance_m": 0.10,
+    "center_to_center_spacing_m": 0.40,
+    "motion_policy": "one_vehicle_at_a_time"
+  },
+  "robots": [
+    {
+      "robot_id": 1,
+      "tag_id": 1,
+      "detections_url": "http://robot-1.local:8080/detections.json"
+    },
+    {
+      "robot_id": 2,
+      "tag_id": 2,
+      "detections_url": "http://robot-2.local:8080/detections.json"
+    },
+    {
+      "robot_id": 3,
+      "tag_id": 3,
+      "detections_url": "http://robot-3.local:8080/detections.json"
+    }
+  ]
+}
+
