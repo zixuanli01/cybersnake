@@ -84,6 +84,5 @@ CyberSnake 的目标始终是：
 4. [扫描、建图与对接算法](02_system_architecture/algorithm_design.md)
 5. [实车实验与工程经验](04_experiments_and_evidence/experiments_and_lessons.md)
 6. [下一代系统方案](05_future_and_hardware/future_work.md)
-7. [到底上传什么到 Git](UPLOAD_TO_GIT.md)
 
 完整目录说明见 [ARCHIVE_MANIFEST.md](ARCHIVE_MANIFEST.md)。

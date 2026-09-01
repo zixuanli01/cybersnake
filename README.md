@@ -83,7 +83,6 @@ The project demonstration is a communication artifact covering the wider project
 6. [algorithm_design.md](02_system_architecture/algorithm_design.md) — scan, map, planning and docking algorithms.
 7. [experiments_and_lessons.md](04_experiments_and_evidence/experiments_and_lessons.md) — physical validation and engineering findings.
 8. [future_work.md](05_future_and_hardware/future_work.md) — the path to a reliable next-generation platform.
-9. [UPLOAD_TO_GIT.md](UPLOAD_TO_GIT.md) — exactly what belongs in the Git repository and a command template.
 
 The remaining documents provide coordinate-frame, vision, centreline, platform, power-reconfiguration and limitation details. [ARCHIVE_MANIFEST.md](ARCHIVE_MANIFEST.md) gives the complete directory map.
 

@@ -11,7 +11,6 @@ cybersnake_project_archive/
 ├── README.zh-CN.md                 # 中文入口，建议先看
 ├── README.md                       # 英文 Git 首页
 ├── ARCHIVE_MANIFEST.md             # 本目录说明
-├── UPLOAD_TO_GIT.md                # 到底上传什么及命令模板
 ├── README_ARCHIVE.md               # 旧入口兼容文件
 ├── .gitignore
 ├── .gitattributes                  # 二进制媒体的 Git 属性
@@ -81,7 +80,6 @@ cybersnake_project_archive/
 7. `06_git_release/GIT_RELEASE_GUIDE.md`：准备把代码和材料放上 Git 时再看。
 8. `software/six_robot_simulation/README.md`：运行六车仿真和测试。
 9. `software/turtlebot_validation/README.md`：了解三车实车代码及安全边界。
-10. `UPLOAD_TO_GIT.md`：建立 GitHub 仓库前按清单操作。
 
 ## 各分类用途
 
@@ -101,4 +99,4 @@ cybersnake_project_archive/
 
 ## 归档边界
 
-这个目录现在是可以公开发布的“结项文档 + 脱敏代码 + 测试 + 示例配置 + 精选证据 + 最终海报与演示视频”版本。原始私钥、真实内网配置、重复二进制依赖、全部运行日志、原始大视频和其他未审核媒体仍然没有复制进来。后续新增材料时继续按 `UPLOAD_TO_GIT.md` 和 `06_git_release/GIT_RELEASE_GUIDE.md` 做人工确认。
+这个目录现在是可以公开发布的“结项文档 + 脱敏代码 + 测试 + 示例配置 + 精选证据 + 最终海报与演示视频”版本。原始私钥、真实内网配置、重复二进制依赖、全部运行日志、原始大视频和其他未审核媒体仍然没有复制进来。后续新增材料时继续按 `06_git_release/GIT_RELEASE_GUIDE.md` 做人工确认。
